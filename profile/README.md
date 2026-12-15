@@ -12,7 +12,7 @@
   &nbsp;·&nbsp;
   <a href="https://cigalis.fr/blog">Blog</a>
   &nbsp;·&nbsp;
-  <a href="mailto:contact@cigalis.fr">contact@cigalis.fr</a>
+  <a href="https://cigalis.fr/contact">Contact</a>
 </p>
 
 <br>
@@ -66,7 +66,7 @@ Oxmark has a few sibling projects, each with its own published measurements:
 
 ## Get in touch
 
-Have a project, or an application that needs a new home? Write to [contact@cigalis.fr](mailto:contact@cigalis.fr) or use the [contact form](https://cigalis.fr/contact). A few lines about your context are enough to start.
+Have a project, or an application that needs a new home? Tell us about it through the [contact form](https://cigalis.fr/contact) on our website. A few lines about your context are enough to start.
 
 <br>
 
