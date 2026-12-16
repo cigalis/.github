@@ -1,7 +1,7 @@
 <a href="https://cigalis.fr">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <img alt="Cigalis, software publisher and IT services in Montpellier, France. Software built to last." src="./assets/banner-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cigalis/.github/main/profile/assets/banner-dark.svg">
+    <img alt="Cigalis, software publisher and IT services in Montpellier, France. Software built to last." src="https://raw.githubusercontent.com/cigalis/.github/main/profile/assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
@@ -45,8 +45,8 @@ We care about one thing above the rest: software that answers straight away, eve
 [**Oxmark**](https://github.com/oxmark/oxmark) is a Markdown engine written in Rust, compatible with Comark. It turns Markdown into HTML with Comark components, GitHub Flavored Markdown, footnotes and YAML frontmatter. We built it for our own products and released it under the Apache-2.0 license.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/oxmark-bench-dark.svg">
-  <img alt="Oxmark 0.4 versus Comark 0.10 on Node 22: 15 times faster on 214 real READMEs, 22 times faster on a short document rendered 1,000 times, 6.5 times faster on 228 KB of highlighted Rust code." src="./assets/oxmark-bench-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cigalis/.github/main/profile/assets/oxmark-bench-dark.svg">
+  <img alt="Oxmark 0.4 versus Comark 0.10 on Node 22: 15 times faster on 214 real READMEs, 22 times faster on a short document rendered 1,000 times, 6.5 times faster on 228 KB of highlighted Rust code." src="https://raw.githubusercontent.com/cigalis/.github/main/profile/assets/oxmark-bench-light.svg" width="100%">
 </picture>
 
 <sub>Measured on December 12, 2026 with default options on both sides, same input, same machine (4 vCPU cloud container), median of three alternated sessions. The method and the commands to rerun it are in the <a href="https://oxmark.github.io/docs/guide/benchmarks">Oxmark docs</a>.</sub>
